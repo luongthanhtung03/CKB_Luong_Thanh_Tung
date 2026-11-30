@@ -62,21 +62,28 @@ from the ground up, assuming nothing.
 
 ## Highlights so far
 
-- **A Type Script of my own** — [counter](exercises/counter-script/), in
-  TypeScript. It may only be created at zero and only incremented by one.
-  23 tests pass, of which 18 assert *failure* and the specific error code.
-  Deployed to devnet, and the chain refused both invalid transitions I threw at
-  it.
-- **A transaction inspector** — [transfer-ckb](exercises/transfer-ckb/), built
-  with CCC, used to verify the Cell Model against a transfer I made myself
-  rather than take it from the docs. Write-up:
-  [annotated transaction](notes/transaction-anatomy.md).
-- **Four tooling issues** found on the beginner path and written up with
-  suggested fixes, one of which blocks every contract test on Windows:
-  [findings](notes/findings/offckb-install-observations.md).
-- **CI** runs the typecheck and the contract tests on a clean machine, so the
-  claims in this log are checked rather than asserted:
-  [ci.yml](.github/workflows/ci.yml).
+- **Both projects on npm:** [ckb-session-kit 2.4.1](https://www.npmjs.com/package/ckb-session-kit)
+  and [ckb-cycle-tools 1.6.1](https://www.npmjs.com/package/ckb-cycle-tools).
+- **The session lock on public testnet** since Week 2
+  ([deploy transaction](https://testnet.explorer.nervos.org/transaction/0xab2e69b8b97c15bddeb80954edd6d33befcd2fe9e4243377a46f14a3e1c343d2)),
+  with refusals shown on chain, not only in tests.
+- **An outside project using the session kit:** [CrowdCell PR #14](https://github.com/alesfer001/CrowdCell/pull/14)
+  adds session-funded pledges, approved after the maintainer's own JoyID test on testnet.
+- **An outside project using the cycle tools:** the Crowns game
+  [profiled and found its costliest function](https://github.com/Nervos-Community-Catalyst/CKBuilder-projects/issues/45#issuecomment-7138152489)
+  with ckb-cycle-tools.
+- **A mainnet cycle atlas:** 1,002 of 1,002 random mainnet transactions match the
+  node's cycle count ([report](https://github.com/luongthanhtung03/ckb-cycle-tools/blob/main/atlas/2026-11-24/report.md),
+  [Nervos Talk](https://talk.nervos.org/t/11245)).
+- **Upstream pull requests merged:** [offckb#559](https://github.com/ckb-devrel/offckb/pull/559),
+  [ckb-standalone-debugger#212](https://github.com/nervosnetwork/ckb-standalone-debugger/pull/212),
+  [ckb-js-vm#104](https://github.com/nervosnetwork/ckb-js-vm/pull/104) and
+  [ckb-js-vm#105](https://github.com/nervosnetwork/ckb-js-vm/pull/105).
+- **Week 1, in this repository:** a [counter Type Script](exercises/counter-script/)
+  (23 tests, deployed to devnet), a [transaction inspector](exercises/transfer-ckb/)
+  with an [annotated transaction](notes/transaction-anatomy.md),
+  [four tooling issues](notes/findings/offckb-install-observations.md) (Week 1; later
+  upstream issues and PRs are in the weekly reports), and [CI](.github/workflows/ci.yml).
 
 ## The standard I hold myself to
 
@@ -88,6 +95,11 @@ someone else's repository.
 Never a claim whose only evidence is a file in this repository.
 
 ## Running the code
+
+The two projects have their own setup instructions in
+[ckb-session-kit](https://github.com/luongthanhtung03/ckb-session-kit) and
+[ckb-cycle-tools](https://github.com/luongthanhtung03/ckb-cycle-tools). The
+exercises below are this repository's own code.
 
 Everything is TypeScript. Each exercise is self-contained:
 
