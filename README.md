@@ -68,7 +68,7 @@ from the ground up, assuming nothing.
   ([deploy transaction](https://testnet.explorer.nervos.org/transaction/0xab2e69b8b97c15bddeb80954edd6d33befcd2fe9e4243377a46f14a3e1c343d2)),
   with refusals shown on chain, not only in tests.
 - **An outside project using the session kit:** [CrowdCell PR #14](https://github.com/alesfer001/CrowdCell/pull/14)
-  adds session-funded pledges, approved after the maintainer's own JoyID test on testnet.
+  adds session-funded pledges; approved after the maintainer's own JoyID test on testnet, merged 30 Nov 2026.
 - **An outside project using the cycle tools:** the Crowns game
   [profiled and found its costliest function](https://github.com/Nervos-Community-Catalyst/CKBuilder-projects/issues/45#issuecomment-7138152489)
   with ckb-cycle-tools.
