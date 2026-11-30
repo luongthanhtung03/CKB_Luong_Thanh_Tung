@@ -31,10 +31,18 @@ from the ground up, assuming nothing.
 
 ## Weekly reports
 
-| Week | Period | Report |
-|---|---|---|
-| 1 | 26–27 Aug 2026 | [week-01-report.md](reports/week-01-report.md) |
-| 1.5 | 28 Sep – 3 Oct 2026 | [week-01.5-report.md](reports/week-01.5-report.md) |
+| Week | Period | Summary | Report |
+|---|---|---|---|
+| 1 | 26–27 Aug 2026 | Devnet set up, a first transaction inspected, the counter Type Script | [week-01-report.md](reports/week-01-report.md) |
+| 1.5 | 28 Sep – 3 Oct 2026 | The devnet work moved to public testnet | [week-01.5-report.md](reports/week-01.5-report.md) |
+| 2 | 5 – 10 Oct 2026 | Both projects scaffolded with CI; session lock on testnet; pay-per-read; cycle profiling CLI and harness | [week-02-report.md](reports/week-02-report.md) |
+| 3 | 12 – 17 Oct 2026 | Review fixes in both projects; lock redeployed; examples and API reference | [week-03-report.md](reports/week-03-report.md) |
+| 4 | 19 – 24 Oct 2026 | CKB Place, pay-per-minute, token sessions; cycles in the browser and on pull requests | [week-04-report.md](reports/week-04-report.md) |
+| 5 | 26 – 31 Oct 2026 | ckb-session-kit 1.0 and ckb-cycle-tools 1.0 / 1.1.0 on npm; security evidence; mainnet cycle atlas | [week-05-report.md](reports/week-05-report.md) |
+| 6 | 2 – 7 Nov 2026 | The mentor's review answered on public testnet; session kit 2.0–2.2, cycle tools 1.2–1.3 | [week-06-report.md](reports/week-06-report.md) |
+| 7 | 9 – 14 Nov 2026 | The CrowdCell pledge session run on public testnet; atlas re-run, 1,002 of 1,002 match | [week-07-report.md](reports/week-07-report.md) |
+| 8 | 16 – 21 Nov 2026 | CrowdCell PR #14 approved; ckb-cycle-tools 1.4.0 with per-spawned-script profiles | [week-08-report.md](reports/week-08-report.md) |
+| 9 | 23 – 28 Nov 2026 | ckb-session-kit 2.3.0–2.4.1 and ckb-cycle-tools 1.5.0–1.6.1 on npm; CrowdCell PR #15 | [week-09-report.md](reports/week-09-report.md) |
 
 ## Where things are
 
