@@ -43,6 +43,7 @@ from the ground up, assuming nothing.
 | 7 | 9 – 14 Nov 2026 | The CrowdCell pledge session run on public testnet; atlas re-run, 1,002 of 1,002 match | [week-07-report.md](reports/week-07-report.md) |
 | 8 | 16 – 21 Nov 2026 | CrowdCell PR #14 approved; ckb-cycle-tools 1.4.0 with per-spawned-script profiles | [week-08-report.md](reports/week-08-report.md) |
 | 9 | 23 – 28 Nov 2026 | ckb-session-kit 2.3.0–2.4.1 and ckb-cycle-tools 1.5.0–1.6.1 on npm; CrowdCell PR #15 | [week-09-report.md](reports/week-09-report.md) |
+| 10 | 29 Nov – 5 Dec 2026 | ckb-session-kit 2.5.0 and ckb-cycle-tools 1.7.0–1.7.1 on npm; CrowdCell PR #14 merged, #15 approved | [week-10-report.md](reports/week-10-report.md) |
 
 ## Where things are
 
@@ -62,8 +63,8 @@ from the ground up, assuming nothing.
 
 ## Highlights so far
 
-- **Both projects on npm:** [ckb-session-kit 2.4.1](https://www.npmjs.com/package/ckb-session-kit)
-  and [ckb-cycle-tools 1.6.1](https://www.npmjs.com/package/ckb-cycle-tools).
+- **Both projects on npm:** [ckb-session-kit 2.5.0](https://www.npmjs.com/package/ckb-session-kit)
+  and [ckb-cycle-tools 1.7.1](https://www.npmjs.com/package/ckb-cycle-tools).
 - **The session lock on public testnet** since Week 2
   ([deploy transaction](https://testnet.explorer.nervos.org/transaction/0xab2e69b8b97c15bddeb80954edd6d33befcd2fe9e4243377a46f14a3e1c343d2)),
   with refusals shown on chain, not only in tests.
